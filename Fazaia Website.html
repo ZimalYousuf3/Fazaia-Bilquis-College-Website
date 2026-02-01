@@ -1,0 +1,223 @@
+<!DOC TYPE html>
+<html>
+<head>
+     <title>Fazaia Bilquis College of Education</title>
+     <style> 
+
+     header {
+            Background-color:lightblue ; 
+            padding:1% ;
+            font-family:Sans-serif;
+            font-weight:bold;
+            color: darkblue;
+            font-size:195%;
+            text-align:center;
+
+            align-items: center;
+            gap: 20px ;
+            display:flex;
+            justify-content: center;
+     }    
+     
+     .logo {
+          margin-left: 0% ;
+          float:left;
+          padding-bottom:1%;
+          padding-top:0% ;
+          display:flex;
+         }
+
+      .college {
+               float:right ;
+               width:28%;
+               margin-right:4% ;
+               margin-top:2%
+               }
+     
+      nav {
+           text-align:center ;
+           Background-color:darkblue ;
+           padding: 1% ;
+           }
+
+      nav a {
+            color:White;
+            font-weight:bold;
+            margin:1%;
+            text-decoration:none;
+            font-family:Sans-serif;
+            }
+
+      nav a:hover {
+                   text-decoration:underline;
+                  }
+      
+      section {
+                padding:1% ;
+                margin-left:3% ;
+              }
+
+      table {  
+              width:60% ;
+              border-collapse: collapse;
+              font-family: Sans-serif ;
+            }
+
+      table th,td {  
+              border:1px solid black ;
+              text-align : center ;
+              padding:1%
+                  }
+
+      table th {
+                  Background-color:darkblue;
+                  color:white
+                }
+
+      table td {
+                  Background-color:lightblue;
+                  color:black
+                }
+
+      h2 {
+          color :black ;
+          font-family: Sans-serif ;
+          font-weight:bold;
+          margin-top:10%
+          }
+       
+      p {
+         font-family: Sans-serif ;
+        }
+
+     form { 
+          width : 30%;
+          padding: 1%; 
+          Background-color:lightblue;
+          }
+      
+     form,lable {  padding:2%;
+                   font-family: Sans-serif ;
+                   font-weight:bold;
+                   color : darkblue;
+                }
+      input {
+             margin:2% ;
+             padding: 10px;
+             width : 100%;
+             cursor : pointer
+            }
+      button {
+              Background-color:darkblue;
+              font-weight:bold;
+              color : white;
+              padding:10px;
+              font-family: Sans-serif ;
+              width : 100%;
+              border : none;
+             }
+      .createAccount {
+              Background-color:darkblue;
+              font-weight:bold;
+              color : white;
+              padding:10px;
+              font-family: Sans-serif ;
+              width : 100%;
+              border : none;
+             }
+
+     button:hover { 
+                    Background-color:blue;
+                  }
+
+
+      footer {
+              text-align:center ;
+              font-family: sans-serif;
+              Background-color:lightblue ;
+              color: darkblue;
+              font-weight:bold;
+              padding:1%;
+              margin:1px;
+              }
+
+
+     </style>
+</head>
+<body>
+     <header>
+           <img src="logo.png" class="logo">FAZAIA BILQUIS COLLEGE OF EDUCATION<br>NUR KHAN RAWALPINDI
+     </header>
+     
+     <nav>
+         <a href="#Home">Home</a>
+         <a href="#About us">About us</a>
+         <a href="#Departments">Departments</a>
+         <a href="#Login">Login</a>
+     </nav>
+
+     <section id="About us">
+
+     <img src="college.jpg" class="college">
+     <h2>About the College</h2>
+     <p>
+        Fazaia Bilquis College has a rich history dating back to its establishment in 1984. <br>
+        Initially founded as Mujahida Academy, it served as a centre for Pakistan Air Force <br> 
+        Women Association (PAFWA) activities and Women education and training. <br>
+        At its inception, the College was affiliated with Punjab University.
+     </p>
+
+     </section>
+
+     <section id="Departments">
+     <h2>Departments</h2>
+       <table>
+           <tr>
+              <th>Department</th>
+              <th>Head of Department</th>
+           </tr>
+           
+           <tr>
+              <td>Computer Science</td>
+              <td>Dr.Ehtisham</td>
+           </tr>
+           
+           <tr>
+              <td>Psychology</td>
+              <td>Dr.Ayesha</td>
+           </tr>
+           
+     </table>
+     </section>
+
+      <section id="Login">
+
+      <h2>Login</h2>
+      <form>
+          <lable>Username/Email</lable> <br>
+          <input type="text"> <br>
+
+          <lable>Student ID</lable> <br>
+          <input type="text" placeholder="e.g BSCS-14-F25-1"> <br>
+
+          <lable> Password </lable> <br>
+          <input type="text"> <br>
+          <button onclick = "showMessage()" >Submit </button> 
+          <br> <br>
+          <button class = "createAccount" >Create an Account</button>
+          
+          <script> 
+                  function showMessage() {
+                                             alert("Login Successfull")
+                                          }
+                              
+          </script>
+
+      </section>
+ 
+      <footer>
+      © 2026 Fazaia Bilquis College of Education
+      </footer>
+
+</body>
+</html>
